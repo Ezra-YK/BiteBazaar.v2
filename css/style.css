@@ -45,7 +45,7 @@ nav a::after{
 #home{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%),
-        url(../Assets/images/herosection.png);
+        url(Assets/images/herosection.png);
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
