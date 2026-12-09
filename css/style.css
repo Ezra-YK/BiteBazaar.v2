@@ -45,7 +45,7 @@ nav a::after{
 #home{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%),
-        url(Assets/images/herosection.png);
+        url(../Assets/images/herosection.png);
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
@@ -142,7 +142,7 @@ nav a::after{
 #menu{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%),
-        url("Assets/images/menuherosection.png");
+        url("../Assets/images/menuherosection.png");
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
@@ -157,7 +157,7 @@ nav a::after{
 #about{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%),
-        url("Assets/images/aboutherosection.png");
+        url("../Assets/images/aboutherosection.png");
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
@@ -172,7 +172,7 @@ nav a::after{
 #contact{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%), 
-        url("Assets/images/contactherosection.png");
+        url("../Assets/images/contactherosection.png");
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
@@ -187,7 +187,7 @@ nav a::after{
 #cart{
     background-image:
         linear-gradient(  rgba(18, 18, 18, 0.57) 100%), 
-        url("Assets/images/cartherosection.png");
+        url("../Assets/images/cartherosection.png");
     background-repeat: no-repeat;
     background-position:center;
     background-size: cover;
@@ -987,7 +987,7 @@ nav a::after{
     margin:0;
 }
 .offer-content{
-    background-image: url(Assets/images/dosa-discount.png);
+    background-image: url(../Assets/images/dosa-discount.png);
     height: 300px;
     width: 99.6%;
     border-radius: 10px;
