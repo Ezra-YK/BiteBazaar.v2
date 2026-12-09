@@ -254,8 +254,8 @@ footer > p:last-child {
 /* Home Hero */
 #home {
     background-image:
-        linear-gradient(rgba(18, 18, 18, 0.57) 100%),
-        url(../Assets/images/herosection.png);
+        linear-gradient(rgba(18, 18, 18, 0.57), rgba(18, 18, 18, 0.57)),
+        url("../Assets/images/herosection.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -570,7 +570,7 @@ footer > p:last-child {
 /* Menu Hero */
 #menu {
     background-image:
-        linear-gradient(rgba(18, 18, 18, 0.57) 100%),
+        linear-gradient(rgba(18, 18, 18, 0.57), rgba(18, 18, 18, 0.57)),
         url("../Assets/images/menuherosection.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -935,7 +935,7 @@ footer > p:last-child {
 /* About Hero */
 #about {
     background-image:
-        linear-gradient(rgba(18, 18, 18, 0.57) 100%),
+        linear-gradient(rgba(18, 18, 18, 0.57), rgba(18, 18, 18, 0.57)),
         url("../Assets/images/aboutherosection.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -1293,7 +1293,7 @@ footer > p:last-child {
 /* Contact Hero */
 #contact {
     background-image:
-        linear-gradient(rgba(18, 18, 18, 0.57) 100%),
+        linear-gradient(rgba(18, 18, 18, 0.57), rgba(18, 18, 18, 0.57)),
         url("../Assets/images/contactherosection.png");
     background-repeat: no-repeat;
     background-position: center;
@@ -1466,7 +1466,7 @@ footer > p:last-child {
 /* Cart Hero */
 #cart {
     background-image:
-        linear-gradient(rgba(18, 18, 18, 0.57) 100%),
+        linear-gradient(rgba(18, 18, 18, 0.57), rgba(18, 18, 18, 0.57)),
         url("../Assets/images/cartherosection.png");
     background-repeat: no-repeat;
     background-position: center;
