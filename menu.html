@@ -3,21 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BiteBazaar</title>
+    <title>Menu - BiteBazaar</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Black+Ops+One&family=Isometra&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mogra&family=Noto+Sans+Tamil:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    
 
     <header>
         <a href="Home.html">
-        <img src="/Assets/icons/Primary_logo.png" alt="BiteBazaar Logo" class="logo" width="150">
+            <img src="/Assets/icons/Primary_logo.png" alt="BiteBazaar Logo" class="logo" width="150">
         </a>
-  
-        <!--Navigation Menu-->
+
+        <!-- Navigation Menu -->
         <nav>
             <a href="Home.html">Home</a>
             |
@@ -27,232 +26,410 @@
             |
             <a href="contact.html">Contact</a>
             |
-            <a href="cart.html">
-                Cart
-            </a>
+            <a href="cart.html">Cart</a>
         </nav>
- 
     </header>
 
+    <main>
         <section id="menu">
-        <h1>Explore Our Delicious <span>Menu</span></h1>
- 
-        <p>Discover freshly prepared pizzas, burgers, pasta,
-           biryani, desserts and many more delicious dishes
-           made with premium ingredients.
-        </p>
-    </section>
-
-
-
-  <section id="categories">
-    <h2>    
-        <span></span>
-        Browse Categories
-        <span></span>
-    </h2>
-
-    <div>
-        <article>
-            <img src="/Assets/icons/dosa icon.png" alt="Dosa"   
-             width="100" height="100">
-            <h3>Dosa</h3>
-        </article>
-
-        <article>
-            <img src="/Assets/icons/idly icon.png" alt="Idly" 
-            width="100" height="100">
-            <h3>Idly</h3>
-        </article>
-
-        <article>
-            <img src="/Assets/icons/poori icon.png" 
-            width="100" height="100">
-            <h3>Poori</h3>
-        </article>
-
-        <article>
-            <img src="/Assets/icons/chapati icon.png" 
-            width="100" height="100">
-            <h3>Chapati</h3>
-        </article>
-
-        <article>
-            <img src="/Assets/icons/parotta icon.png" alt="Parotta" 
-            width="100"height="100">
-            <h3>Parotta</h3>
-        </article>
-    </div>
-</section>
-
-
-
-<section id="menu-items">
-
-
-<h2>
-        <span></span>
-        Popular Dishes
-        <span></span>
-    </h2>
-
-    <div>
-
-        <!-- Menu Item 1 -->
-
-        <article>
-
-            <span class="tag">Bestseller</span>
-
-            <img src="/Assets/images/dosa.webp" alt="Crispy Dosa">
-
-            <h3>Crispy Dosa</h3>
-
-            <p class="rating">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-                <small>(120)</small>
+            <h1>Explore Our Delicious <span>Menu</span></h1>
+            <p>
+                Discover crispy dosas, soft steamed idlies, flaky parottas,
+                traditional snacks, filter coffee, and desserts made fresh every day.
             </p>
+        </section>
 
-            <p class="price">₹80</p>
+        <section id="categories">
+            <h2>
+                <span></span>
+                Browse Categories
+                <span></span>
+            </h2>
 
-            <button>
-                <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
-                Add to Cart
-            </button>
+            <div>
+                <article>
+                    <img src="/Assets/icons/starter-icon.webp" alt="Dosa" width="100" height="100">
+                    <h3>Starters</h3>
+                </article>
 
- </article>
+                <article>
+                    <img src="/Assets/icons/main-course-icon.webp" alt="Idly" width="100" height="100">
+                    <h3>Main Course</h3>
+                </article>
 
-        <!-- Menu Item 2 -->
+                <article>
+                    <img src="/Assets/icons/fresh-juice-icon.webp" alt="Poori" width="100" height="100">
+                    <h3>Fresh Juices</h3>
+                </article>
 
-        <article>
+                <article>
+                    <img src="/Assets/icons/hot-drink-icon.webp" alt="Chapati" width="100" height="100">
+                    <h3>Hot Drinks</h3>
+                </article>
 
-            <img src="/Assets/images/idly.webp" alt="Steamed Idly (2 Pcs)">
+                <article>
+                    <img src="/Assets/icons/desserts-icon.webp" alt="Parotta" width="100" height="100">
+                    <h3>Desserts</h3>
+                </article>
+            </div>
+        </section>
 
-            <h3>Steamed Idly (2 Pcs)</h3>
+        <section id="menu-items">
+            <h2>
+                <span></span>
+                Our Menu
+                <span></span>
+            </h2>
 
-            <p class="rating">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-                <small>(98)</small>
-            </p>
+            <!-- 1. Starters -->
+            <div class="menu-category">
+                <h3>Starters & Tiffin Sides</h3>
+                <div class="menu-grid">
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/medu-vada.webp" alt="Medu Vada">
+                        <h3>Medu Vada (2 Pcs)</h3>
+                        <p class="rating">★★★★★ <small>(112)</small></p>
+                        <p class="price">₹60</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <p class="price">₹40</p>
+                    <article>
+                        <span class="tag spicy">Spicy</span>
+                        <img src="/Assets/images/ghee-podi-idly.webp" alt="Ghee Podi Mini Idly">
+                        <h3>Ghee Podi Mini Idly</h3>
+                        <p class="rating">★★★★★ <small>(95)</small></p>
+                        <p class="price">₹85</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <button>
-                <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
-                Add to Cart
-            </button>
+                    <article>
+                        <img src="/Assets/images/Green Chilli Bajji.webp" alt="Green Chilli Bajji">
+                        <h3>Green Chilli Bajji</h3>
+                        <p class="rating">★★★★☆ <small>(78)</small></p>
+                        <p class="price">₹75</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        </article>
+                    <article>
+                        <span class="tag spicy">Spicy</span>
+                        <img src="/Assets/images/paneer-65.webp" alt="South Indian Paneer 65">
+                        <h3>South Indian Paneer 65</h3>
+                        <p class="rating">★★★★★ <small>(88)</small></p>
+                        <p class="price">₹145</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+                </div>
+            </div>
 
-        <!-- Menu Item 3 -->
+            <!-- 2. Main Course -->
+            <div class="menu-category">
+                <h3>Main Course</h3>
+                <div class="menu-grid">
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/dosa.webp" alt="Crispy Dosa">
+                        <h3>Crispy Masala Dosa</h3>
+                        <p class="rating">★★★★★ <small>(120)</small></p>
+                        <p class="price">₹80</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        <article>
+                    <article>
+                        <img src="/Assets/images/ghee-roast.webp" alt="Madurai Ghee Roast">
+                        <h3>Madurai Ghee Roast</h3>
+                        <p class="rating">★★★★★ <small>(104)</small></p>
+                        <p class="price">₹115</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <img src="/Assets/images/poori.webp" alt="Poori channa">
+                    <article>
+                        <img src="/Assets/images/idly.webp" alt="Steamed Idly (2 Pcs)">
+                        <h3>Steamed Idly (2 Pcs)</h3>
+                        <p class="rating">★★★★★ <small>(98)</small></p>
+                        <p class="price">₹40</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
+                    <article>
+                        <img src="/Assets/images/poori.webp" alt="Poori Channa Masala">
+                        <h3>Poori Channa Masala</h3>
+                        <p class="rating">★★★★★ <small>(85)</small></p>
+                        <p class="price">₹90</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <h3>Poori Channa Masala</h3>
+                    <article>
+                        <span class="tag spicy">Homemade</span>
+                        <img src="/Assets/images/chapati.webp" alt="Whole Wheat Chapathi">
+                        <h3>Whole Wheat Chapathi</h3>
+                        <p class="rating">★★★★★ <small>(110)</small></p>
+                        <p class="price">₹60</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <p class="rating">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-                <small>(85)</small>
-            </p>    
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/parotta.webp" alt="Flaky Parotta (2 Pcs)">
+                        <h3>Flaky Parotta (2 Pcs)</h3>
+                        <p class="rating">★★★★★ <small>(75)</small></p>
+                        <p class="price">₹59</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <p class="price">₹90</p>
+                    <article>
+                        <span class="tag spicy">Spicy</span>
+                        <img src="/Assets/images/kothu-parotta.webp" alt="Veg Kothu Parotta">
+                        <h3>Veg Kothu Parotta</h3>
+                        <p class="rating">★★★★★ <small>(92)</small></p>
+                        <p class="price">₹135</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+                    <article>
+                        <span class="tag spicy">Spicy</span>
+                        <img src="/Assets/images/chilli parotta.webp" alt="Chilli Parotta">
+                        <h3>Chilli Parotta</h3>
+                        <p class="rating">★★★★★ <small>(92)</small></p>
+                        <p class="price">₹125</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+                </div>
+            </div>
 
-            <button>
-                <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
-                Add to Cart
-            </button>
+            <!-- 3. Fresh Juices -->
+            <div class="menu-category">
+                <h3>Fresh Juices</h3>
+                <div class="menu-grid">
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/watermelon-juice.webp" alt="Fresh Watermelon Juice">
+                        <h3>Watermelon Juice</h3>
+                        <p class="rating">★★★★☆ <small>(71)</small></p>
+                        <p class="price">₹75</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        </article>
+                    <article>
+                        <img src="/Assets/images/mosambi-juice.webp" alt="Fresh Mosambi Juice">
+                        <h3>Mosambi Juice</h3>
+                        <p class="rating">★★★★★ <small>(68)</small></p>
+                        <p class="price">₹80</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+                    
+                    <article>
+                        <span class="tag">Fresh</span>
+                        <img src="/Assets/images/pomegranate-juice.webp" alt="Fresh Pomegranate Juice">
+                        <h3>Pomegranate Juice</h3>
+                        <p class="rating">★★★★★ <small>(92)</small></p>
+                        <p class="price">₹95</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        <!-- Menu Item 4 -->
+                    <article>
+                        <img src="/Assets/images/pineapple-juice.webp" alt="Fresh Pineapple Juice">
+                        <h3>Pineapple Juice</h3>
+                        <p class="rating">★★★★☆ <small>(76)</small></p>
+                        <p class="price">₹80</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        <article>
+                    <article>
+                        <img src="/Assets/images/lime-juice.webp" alt="Fresh Lime Mint Cooler">
+                        <h3>Mint Lime Cooler</h3>
+                        <p class="rating">★★★★★ <small>(108)</small></p>
+                        <p class="price">₹60</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <span class="tag spicy">Homemade</span>
+                </div>
+            </div>
 
-            <img src="/Assets/images/chapati.webp" alt="Whole Wheat Chapathi">
+            <!-- 4. Hot Drinks -->
+            <div class="menu-category">
+                <h3>Hot Drinks</h3>
+                <div class="menu-grid">
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/filter-coffee.webp" alt="Degree Filter Coffee">
+                        <h3>Degree Filter Coffee</h3>
+                        <p class="rating">★★★★★ <small>(140)</small></p>
+                        <p class="price">₹55</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <h3>Whole Wheat Chapathi</h3>
+                    <article>
+                        <img src="/Assets/images/masala-tea.webp" alt="Masala Tea">
+                        <h3>Masala Tea</h3>
+                        <p class="rating">★★★★★ <small>(96)</small></p>
+                        <p class="price">₹40</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <p class="rating">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-                <small>(110)</small>
-            </p>
+                    <article>
+                        <img src="/Assets/images/ginger-tea.webp" alt="Ginger Tea">
+                        <h3>Ginger Lemon Tea</h3>
+                        <p class="rating">★★★★★ <small>(84)</small></p>
+                        <p class="price">₹45</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <p class="price">₹60</p>
+                    <article>
+                        <img src="/Assets/images/hot-badam-milk.webp" alt="Hot Badam Milk">
+                        <h3>Hot Badam Milk</h3>
+                        <p class="rating">★★★★★ <small>(102)</small></p>
+                        <p class="price">₹65</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <button>
-                <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
-                Add to Cart
-            </button>
+                    <article>
+                        <img src="/Assets/images/rose-milk.webp" alt="Chilled Rose Milk">
+                        <h3>Chilled Rose Milk</h3>
+                        <p class="rating">★★★★★ <small>(89)</small></p>
+                        <p class="price">₹70</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+        
+                </div>
+            </div>
 
-        </article>
+            <!-- 5. Desserts -->
+            <div class="menu-category">
+                <h3>Desserts</h3>
+                <div class="menu-grid">
+                    <article>
+                        <span class="tag">Bestseller</span>
+                        <img src="/Assets/images/elaneer-payasam.webp" alt="Elaneer Payasam">
+                        <h3>Elaneer Payasam</h3>
+                        <p class="rating">★★★★★ <small>(105)</small></p>
+                        <p class="price">₹110</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        <!-- Menu Item 5 -->
+                    <article>
+                        <img src="/Assets/images/kesari.webp" alt="Pineapple Rava Kesari">
+                        <h3>Pineapple Rava Kesari</h3>
+                        <p class="rating">★★★★☆ <small>(82)</small></p>
+                        <p class="price">₹75</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-        <article>
+                    <article>
+                        <img src="/Assets/images/gulab-jamun.webp" alt="Hot Gulab Jamun">
+                        <h3>Hot Gulab Jamun (2 Pcs)</h3>
+                        <p class="rating">★★★★★ <small>(94)</small></p>
+                        <p class="price">₹80</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
 
-            <img src="assets/images/parotta.webp" alt="Flaky Parotta (2 Pcs)">
+                    <article>
+                        <img src="/Assets/images/karupatti-halwa.webp" alt="Karupatti Halwa">
+                        <h3>Karupatti Halwa</h3>
+                        <p class="rating">★★★★★ <small>(77)</small></p>
+                        <p class="price">₹95</p>
+                        <button>
+                            <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
+                            Add to Cart
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-            <h3>Flaky Parotta (2 Pcs)</h3>
+        <section id="offer">
+            <div class="offer-content">
+                <h2>Today's Special Offer!</h2>
+                <p>Get <strong>20% OFF</strong> on all orders above <strong>₹499</strong></p>
+                <p>Use Code: <strong>BITE20</strong></p>
+                <a href="menu.html">Order Now</a>
+            </div>
+        </section>
+    </main>
 
-            <p class="rating">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-                <small>(75)</small>
-            </p>
-
-            <p class="price">₹149</p>
-
-            <button>
-                <img src="assets/icons/cart-red.png" alt="Cart" width="14" height="14">
-                Add to Cart
-            </button>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-
-<section id="offer">
-    <div class="offer-content">
-        <h2>Today's Special Offer!</h2>
-        <p>Get <strong>20% OFF</strong> on all orders above
-        <strong>₹499</strong>
-        </p>
-        <p> Use Code: <strong>BITE20</strong> </p>
-        <a href="menu.html"> Order Now </a>
-    </div>
- 
-</section>
-    
     <footer>
         <section>
-            <img src="assets\icons\Badge.png" class="footer-logo" alt="BiteBazaar Logo" width="180">
-            <p> Delicious food delivered to your doorstep.
-                Fresh, fast and tasty!
-            </p>
+            <img src="assets/icons/appicon.png" class="footer-logo" alt="BiteBazaar Logo" width="180">
+            <p>Delicious food delivered to your doorstep. Fresh, fast and tasty!</p>
 
-            <a href="#">
-                <img src="assets/icons/facebook.png" alt="Facebook" width="35" height="35">
-            </a>
-
-            <a href="#">
-                <img src="assets/icons/instagram.png" alt="Instagram" width="35" height="35">
-            </a>
-
-            <a href="#">
-                <img src="assets/icons/twitter.png" alt="Twitter" width="35" height="35">
-            </a>
-
-            <a href="#">
-                <img src="assets/icons/youtube.png" alt="YouTube" width="35" height="35">
-            </a>
+            <a href="#"><img src="assets/icons/facebook.png" alt="Facebook" width="35" height="35"></a>
+            <a href="#"><img src="assets/icons/instagram.png" alt="Instagram" width="35" height="35"></a>
+            <a href="#"><img src="assets/icons/twitter.png" alt="Twitter" width="35" height="35"></a>
+            <a href="#"><img src="assets/icons/youtube.png" alt="YouTube" width="35" height="35"></a>
         </section>
 
         <hr>
@@ -279,16 +456,23 @@
                 <li>Return Policy</li>
                 <li>Terms & Conditions</li>
             </ul>
-
         </section>
 
         <hr>
 
         <section>
             <h3>Contact Us</h3>
-            <p>📞 +91 8610281557</p>
-            <p>✉ support@bitebazaar.com</p>
-            <p> 📍 Kora Food Street, Anna nagar, Chennai 600004 </p>
+            <p><a href="tel:+918610281557">📞 +91 8610281557</a></p>
+            <p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=support@bitebazaar.com" target="_blank" rel="noopener noreferrer">
+                    ✉ support@bitebazaar.com
+                </a>
+            </p>
+            <p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Kora+Food+Street,+Anna+Nagar,+Chennai+600004" target="_blank" rel="noopener noreferrer">
+                    📍 Kora Food Street, Anna nagar, Chennai 600004
+                </a>
+            </p>
         </section>
 
         <hr>
@@ -303,8 +487,7 @@
 
         <hr>
 
-        <p> © 2026 BiteBazaar. All Rights Reserved. </p>
-
+        <p>© 2026 BiteBazaar. All Rights Reserved.</p>
     </footer>
 </body>
 </html>
