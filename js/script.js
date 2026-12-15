@@ -22,3 +22,23 @@ let choice = prompt("Choose a BiteBazaar Category:\n" +
 "4. Hot Drinks\n"+
 "5. Desserts"
 );
+
+switch (choice) {
+    case "1":
+        alert("You have selected Starters!");
+        break;
+    case "2":
+        alert("You have selected Main Course!");
+        break;
+    case "3":
+        alert("You have selected Fresh Juice!");
+        break;
+    case "4":
+        alert("You have selected Hot Drinks!");
+        break;
+    case "5":
+        alert("You have selected Desserts!");
+        break;
+    default:
+        alert("Invalid category selection.");
+}
