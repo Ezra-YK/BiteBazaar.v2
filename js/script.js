@@ -22,4 +22,3 @@ let choice = prompt("Choose a BiteBazaar Category:\n" +
 "4. Hot Drinks\n"+
 "5. Desserts"
 );
-
